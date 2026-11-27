@@ -9,11 +9,7 @@ const client = window.supabase.createClient(
 
 console.log("CLIENTE CREATO", client);
 
-const supabaseClient =
-  window.supabase.createClient(
-    SUPABASE_URL,
-    SUPABASE_KEY
-  );
+const supabaseClient = client;
 
 console.log("✅ Supabase connesso");
 
