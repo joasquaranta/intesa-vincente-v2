@@ -2,7 +2,7 @@
 // INTESA VINCENTE V2
 // SUPABASE CONNECTION
 // =========================
-
+console.log("SUPABASE.JS CARICATO");
 const SUPABASE_URL =
   "https://ffzsztersvbmprfsinxa.supabase.co";
 
