@@ -1,1 +1,115 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intesa Vincente V2</title>
 
+    <link rel="stylesheet" href="./css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="app">
+
+    <header class="hero">
+        <h1>🎯 Intesa Vincente V2</h1>
+        <p>Versione Cloud con Supabase</p>
+    </header>
+
+    <section class="card">
+        <h2>📚 Playlist</h2>
+
+        <input
+            type="text"
+            id="playlistName"
+            placeholder="Nome playlist"
+        >
+
+        <textarea
+            id="playlistWords"
+            placeholder="Una parola per riga"
+        ></textarea>
+
+        <button id="savePlaylistBtn">
+            Salva Playlist
+        </button>
+
+        <div id="playlistList"></div>
+    </section>
+
+    <section class="card">
+        <h2>👥 Giocatori</h2>
+
+        <input
+            type="text"
+            id="groupName"
+            placeholder="Nome gruppo"
+        >
+
+        <textarea
+            id="groupPlayers"
+            placeholder="Un giocatore per riga"
+        ></textarea>
+
+        <button id="saveGroupBtn">
+            Salva Gruppo
+        </button>
+
+        <div id="groupList"></div>
+    </section>
+
+    <section class="card team-card">
+
+        <h2>🎲 Estrazione squadra</h2>
+
+        <div id="slotMachine">
+
+            Premi Estrai
+
+        </div>
+
+        <button id="drawTeamBtn">
+
+            Estrai Squadra
+
+        </button>
+
+        <div id="selectedTeam"></div>
+
+    </section>
+
+    <section class="card">
+
+        <h2>🎮 Partita</h2>
+
+        <button id="startGameBtn">
+
+            Inizia Partita
+
+        </button>
+
+    </section>
+
+    <section class="card">
+
+        <h2>🏆 Classifica</h2>
+
+        <div id="leaderboard"></div>
+
+    </section>
+
+</div>
+
+<script src="./js/supabase.js"></script>
+<script src="./js/players.js"></script>
+<script src="./js/game.js"></script>
+<script src="./js/rankings.js"></script>
+<script src="./js/app.js"></script>
+
+</body>
+</html>
