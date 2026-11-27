@@ -2,12 +2,12 @@
 // INTESA VINCENTE V2
 // SUPABASE CONNECTION
 // =========================
-console.log("SUPABASE.JS CARICATO");
-const SUPABASE_URL =
-  "https://ffzsztersvbmprfsinxa.supabase.co";
+const client = window.supabase.createClient(
+  "https://ffzsztersvbmprfsinxa.supabase.co",
+  "sb_publishable_GD9EmKZvaVxXkoNVpMawWw_hfZrA67B"
+);
 
-const SUPABASE_KEY =
-  "sb_publishable_GD9EmKZvaVxXkoNVpMawWw_hfZrA67B";
+console.log("CLIENTE CREATO", client);
 
 const supabaseClient =
   window.supabase.createClient(
